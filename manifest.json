@@ -1,0 +1,24 @@
+{
+  "name": "متجر عين الأمان لكاميرات المراقبة",
+  "short_name": "عين الأمان",
+  "description": "متجر متكامل لبيع وبرمجة كاميرات المراقبة الذكية وأنظمة الحماية الأمنية",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=192&h=192&q=80",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=512&h=512&q=80",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
